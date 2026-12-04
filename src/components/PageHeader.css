@@ -1,0 +1,7 @@
+.page-header { display: grid; gap: var(--space-5); justify-items: center; text-align: center; }
+.page-header__title {
+  font-size: clamp(3rem, 9vw, 7rem);
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.page-header__sub { max-width: 40rem; font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--color-muted); }

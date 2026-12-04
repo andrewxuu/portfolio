@@ -1,0 +1,2 @@
+.listing { display: grid; gap: clamp(3rem, 7vw, 6rem); }
+.listing__heading { margin-bottom: var(--space-5); font-family: var(--font-display); font-weight: 400; font-size: var(--text-xl); }

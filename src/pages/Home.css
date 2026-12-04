@@ -1,0 +1,15 @@
+.home-work { padding-block: clamp(4rem, 10vw, 10rem); }
+.home-work__list { display: grid; gap: clamp(3.5rem, 7vw, 6rem); }
+.home-work__item { display: grid; gap: var(--space-3); }
+.home-work__cover {
+  display: block;
+  height: clamp(260px, 45vw, 560px);
+  margin-bottom: var(--space-4);
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  transition: transform 0.25s;
+}
+.home-work__cover:hover { transform: translateY(-6px); }
+.home-work__title { font-size: var(--text-xl); }
+.home-work__title a:hover { color: var(--accent-work); }
+.home-work__summary { font-size: var(--text-md); color: var(--color-muted); }

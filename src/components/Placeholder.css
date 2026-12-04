@@ -1,0 +1,11 @@
+.ph-lines { display: grid; gap: 12px; }
+.ph-lines span { height: 12px; border-radius: 6px; background: var(--color-line); }
+.ph-lines span:last-child { width: 60%; }
+.ph-image {
+  display: grid;
+  place-items: center;
+  min-height: min(var(--h), 70vw);
+  border-radius: var(--radius-lg);
+  color: var(--color-card-ink);
+  font-size: var(--text-sm);
+}

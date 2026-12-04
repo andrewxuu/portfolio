@@ -1,0 +1,47 @@
+export const projects = [
+  {
+    slug: 'muse',
+    title: 'Muse',
+    summary: 'A chatbot that tracks your mood and suggests music.',
+    tags: ['Product design', 'Tech lead', 'Presented at Harmonics 2026'],
+    color: 'var(--card-muse)',
+    xp: 50,
+    role: 'Product designer and tech lead',
+    team: '4 people',
+    timeline: '10 weeks',
+    tools: 'Figma, React, Python',
+  },
+  {
+    slug: 'transloc',
+    title: 'TransLoc',
+    summary: 'How reliable the campus bus app feels to riders.',
+    tags: ['UX research', 'Redesign'],
+    color: 'var(--card-transloc)',
+    xp: 50,
+    role: 'UX researcher and designer',
+    team: '3 people',
+    timeline: '8 weeks',
+    tools: 'Figma, Maze, Notion',
+  },
+  {
+    slug: 'party-planning-app',
+    title: 'Party planning app',
+    summary: 'One-line description goes here.',
+    tags: ['Product design', 'Tag'],
+    color: 'var(--card-party)',
+    xp: 50,
+    role: 'Role',
+    team: 'Team',
+    timeline: 'Timeline',
+    tools: 'Tools',
+  },
+]
+
+export const caseStudySections = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'problem', label: 'Problem' },
+  { id: 'research', label: 'Research' },
+  { id: 'design', label: 'Design' },
+  { id: 'outcome', label: 'Outcome' },
+  { id: 'reflection', label: 'Reflection' },
+]

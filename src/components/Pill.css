@@ -1,0 +1,28 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 12px 24px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  transition: transform 0.15s, filter 0.15s;
+}
+.pill:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.pill--solid { background: var(--accent-home); color: #fff; }
+.pill--soft { background: var(--accent-home-soft); color: var(--accent-home); }
+[data-theme="dark"] .pill--solid { color: var(--color-bg); }
+.xp-pill {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-xp);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}

@@ -1,0 +1,12 @@
+.theme-toggle { display: flex; gap: 2px; padding: 3px; border-radius: var(--radius-pill); background: color-mix(in srgb, var(--color-text) 8%, transparent); }
+.theme-toggle button {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  opacity: 0.55;
+}
+.theme-toggle button[aria-pressed="true"] { background: var(--color-bg); opacity: 1; }

@@ -1,0 +1,18 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: var(--text-base);
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: transform 0.15s, filter 0.15s;
+}
+.btn:hover { transform: translateY(-1px); filter: brightness(1.08); }
+.btn--solid { background: var(--accent-home); color: #fff; }
+.btn--soft { background: var(--accent-home-soft); color: var(--accent-home); }
+[data-theme="dark"] .btn--solid { color: var(--color-bg); }

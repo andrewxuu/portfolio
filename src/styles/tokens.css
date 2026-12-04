@@ -1,0 +1,77 @@
+:root {
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-ink: #1b1a17;
+  --color-text: #2b2b2b;
+  --color-muted: #6b665c;
+  --color-soft: #5b5a55;
+  --color-line: #e2dacb;
+  --color-line-strong: rgba(43, 43, 43, 0.2);
+  --color-dot: rgba(43, 43, 43, 0.14);
+  --color-cream: #f6f1e9;
+  --color-card-ink: #2e2a24;
+
+  --accent-home: #2f4a7a;
+  --accent-home-soft: #dde4f0;
+  --accent-work: #a4532f;
+  --accent-writing: #6e3f63;
+  --accent-about: #4f7a7a;
+  --accent-xp: #2f6b4f;
+  --accent-logo: #f3ad47;
+  --accent-note: #fdf0c4;
+
+  --card-muse: #d8c6a5;
+  --card-transloc: #b9cfbf;
+  --card-party: #b7c9d8;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --font-round: "Fredoka", "DM Sans", sans-serif;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.75rem, 3vw, 2.5rem);
+  --text-2xl: clamp(2.5rem, 6vw, 4.5rem);
+  --text-display: clamp(3.5rem, 9vw, 7rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 12px 28px rgba(26, 20, 13, 0.12);
+  --page-max: 1120px;
+  --page-pad: clamp(1.25rem, 5vw, 4.5rem);
+  --dot-step: 24px;
+}
+
+[data-theme="dark"] {
+  --color-bg: #1b1a17;
+  --color-surface: #24221e;
+  --color-ink: #f6f1e9;
+  --color-text: #f6f1e9;
+  --color-muted: #b8b1a4;
+  --color-soft: #b8b1a4;
+  --color-line: #3a372f;
+  --color-line-strong: rgba(246, 241, 233, 0.2);
+  --color-dot: rgba(246, 241, 233, 0.12);
+  --accent-home: #8fa8d6;
+  --accent-home-soft: #2c3548;
+  --accent-work: #e08a62;
+  --accent-writing: #c890b9;
+  --accent-about: #8fbcbc;
+}

@@ -1,0 +1,14 @@
+.readout {
+  display: flex;
+  gap: 18px;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+.readout > span { opacity: 0.9; }
+.readout__label { font-weight: 400; opacity: 0.55; margin-right: 2px; }
+@media (max-width: 420px) {
+  .readout { gap: 12px; }
+  .readout > span:last-child { display: none; }
+}
