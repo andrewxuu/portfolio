@@ -87,9 +87,7 @@ export default function Footer() {
           </ul>
         </nav>
         <p className="footer__credit mono">
-          <span>built with react + vite</span>
-          <span className="footer__sep" aria-hidden="true"> · </span>
-          <span>© 2026 andrew xu</span>
+          © 2026 andrew xu
         </p>
       </div>
     </footer>
