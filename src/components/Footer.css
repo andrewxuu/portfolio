@@ -86,5 +86,4 @@
   .footer__bottom { flex-direction: column; margin-top: 40px; }
   .footer__links { gap: 28px; flex-wrap: wrap; justify-content: center; }
   .footer__credit { display: flex; flex-direction: column; align-items: center; line-height: 1.8; }
-  .footer__sep { display: none; }
 }
