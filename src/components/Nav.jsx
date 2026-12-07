@@ -20,7 +20,7 @@ export default function Nav({ onMessage }) {
       </div>
       <nav className="nav__links" aria-label="Main">
         {navLinks.map((l) => (
-          <NavLink key={l.to} to={l.to}>{l.label}</NavLink>
+          <NavLink key={l.to} to={l.to} end>{l.label}</NavLink>
         ))}
       </nav>
       <span className="nav__divider" aria-hidden="true"></span>

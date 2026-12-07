@@ -7,6 +7,7 @@ export const site = {
 }
 
 export const navLinks = [
+  { to: '/', label: 'home' },
   { to: '/work', label: 'work' },
   { to: '/writing', label: 'writing' },
   { to: '/about', label: 'about' },
